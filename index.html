@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <script type="importmap">
+    {
+      "imports": {
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+        "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react": "https://esm.sh/react@^19.2.3/"
+      }
+    }
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Primary Meta Tags -->
+    <title>Street Soul Burgers | Hamburguesería Artesanal en Montevideo, Uruguay</title>
+    <meta name="title" content="Street Soul Burgers | Hamburguesería Artesanal en Montevideo" />
+    <meta name="description" content="Las mejores hamburguesas artesanales de Montevideo. Blend premium de 180g, ingredientes frescos y entrega rápida. Pedí online y recibí en menos de 40 minutos." />
+    <meta name="keywords" content="hamburguesas montevideo, burgers uruguay, comida delivery, hamburguesas artesanales, street food, hamburguesas gourmet" />
+    <meta name="author" content="Street Soul Burgers" />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://streetsoul.uy/" />
+    <meta property="og:title" content="Street Soul Burgers | Hamburguesería Artesanal" />
+    <meta property="og:description" content="Las mejores hamburguesas artesanales de Montevideo. Pedí online y recibí en tu casa." />
+    <meta property="og:image" content="/og-image.jpg" />
+    <meta property="og:locale" content="es_UY" />
+    <meta property="og:site_name" content="Street Soul Burgers" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://streetsoul.uy/" />
+    <meta property="twitter:title" content="Street Soul Burgers | Hamburguesería Artesanal" />
+    <meta property="twitter:description" content="Las mejores hamburguesas artesanales de Montevideo." />
+    <meta property="twitter:image" content="/og-image.jpg" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://streetsoul.uy/" />
+    
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#e11d48" />
+    
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Street Soul Burgers",
+      "image": "/og-image.jpg",
+      "description": "Hamburguesería artesanal en Montevideo. Las mejores hamburguesas con ingredientes premium y entrega rápida.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "18 de Julio 1234",
+        "addressLocality": "Montevideo",
+        "addressCountry": "UY"
+      },
+      "telephone": "+598-99-123-456",
+      "priceRange": "$$",
+      "servesCuisine": "Hamburguesas, Fast Food Gourmet",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "11:30",
+          "closes": "00:00"
+        }
+      ],
+      "url": "https://streetsoul.uy",
+      "menu": "https://streetsoul.uy/#menu"
+    }
+    </script>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      
+      :root {
+        --primary: #e11d48;
+        --bg: #000000;
+      }
+      
+      html {
+        scroll-behavior: auto !important;
+        overflow-x: hidden;
+        width: 100%;
+      }
+      
+      body {
+        font-family: 'Space Grotesk', sans-serif;
+        background-color: var(--bg);
+        color: #ffffff;
+        overflow-x: hidden;
+        position: relative;
+        width: 100%;
+        max-width: 100vw;
+      }
+      
+      #root {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+      
+      .font-title {
+        font-family: 'Bebas Neue', cursive;
+        letter-spacing: 0.02em;
+      }
+      .grain {
+        position: fixed;
+        top: 0; left: 0; width: 100%; height: 100%;
+        background-image: url('https://grainy-gradients.vercel.app/noise.svg');
+        opacity: 0.04;
+        pointer-events: none;
+        z-index: 9999;
+      }
+      .hero-mask {
+        mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+      }
+      .text-outline {
+        -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+        color: transparent;
+      }
+    </style>
+</head>
+  <body>
+    <div class="grain"></div>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
